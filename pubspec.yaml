@@ -6,7 +6,7 @@ description: "A new Flutter project."
 version: 1.0.0+1
 
 environment:
-  sdk: ^3.10.7
+  sdk: ^3.9.0
 
 dependencies:
   flutter:
@@ -16,6 +16,7 @@ dependencies:
   flutter_bloc: ^9.1.1
   hive_ce: ^2.19.3
   hive_ce_flutter: ^2.3.4
+  freezed_annotation: ^2.4.1
 
 dev_dependencies:
   flutter_test:
@@ -24,7 +25,8 @@ dev_dependencies:
  
   flutter_lints: ^6.0.0
   hive_ce_generator: ^1.1.1
-  build_runner: ^2.12.2
+  build_runner: ^2.5.4
+  freezed: ^2.4.7
 
 flutter:
 
